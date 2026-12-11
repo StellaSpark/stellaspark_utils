@@ -60,7 +60,7 @@ breaking change: mark it as **Breaking:** in the changelog.
 - Make it understandable for both technical customers (IT, civil engineering, water management, etc) and non-technical
   people (policy makers, managers, etc), e.g. prefer "Speedup create_index()" over "Refactor create_index() batching".
 - The changelog is public, so don't include sensitive information: no secrets or credentials, no internal URLs or
-  hostnames, no customer names, and no exploitable details of security fixes (e.g. write "Fix pip-audit errors by
+  hostnames, no customer names, and no exploitable details of security fixes (e.g. write "Fix known vulnerabilities by
   bumping vulnerable packages", not which CVE is exploitable and how).
 
 ## Tests

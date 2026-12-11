@@ -9,8 +9,6 @@
 	],
 	"workspaceFolder": "/workspaces",
 
-	"postCreateCommand": "pip-audit -r requirements.txt -r requirements_dev.txt -r requirements_test.txt",
-
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {
 		"ghcr.io/devcontainers/features/git:1": {},

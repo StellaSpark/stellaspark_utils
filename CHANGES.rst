@@ -1,5 +1,5 @@
 ### 4.6 <small> Unreleased </small>
- -
+ - Improve automated scanning of dependencies for known vulnerabilities
 
 ### 4.5 <small> 2026-08-05 </small>
  - Downgrad all logging levels from info to debug

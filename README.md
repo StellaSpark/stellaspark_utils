@@ -99,6 +99,6 @@ TOTAL                         317    175    45%
 cd <project_root>
 make_nice           # Autoformat python code
 pytest              # Test against every Python version listed in setup.py's classifiers
-build               # Runs pip-audit
+build               # Scans dependencies for known vulnerabilities (Trivy) and builds the distribution
 release             # When prompted for password use your PyPI token including the 'pypi-' prefix
 ```
